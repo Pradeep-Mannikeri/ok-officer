@@ -1,0 +1,374 @@
+/* Fonts Poppins */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+/* Fonts Roboto */
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+
+/* Fonts Ubuntu */
+@import url("https://fonts.googleapis.com/css2?family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap");
+
+*,
+::after,
+::before {
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 100%;
+  /* 16px */
+}
+
+:root {
+  /* colors */
+  --primary-100: #ffffff;
+  --primary-95: #ffe6e6;
+  --primary-90: #ffcccc;
+  --primary-85: #ffb3b3;
+  --primary-80: #ff9999;
+  --primary-75: #ff8080;
+  --primary-70: #ff6666;
+  --primary-65: #ff4d4d;
+  --primary-60: #ff3333;
+  --primary-55: #ff1a1a;
+  --primary-50: #ff0000;
+  --primary-45: #e60000;
+  --primary-40: #cc0000;
+  --primary-37: #be0000;
+
+  /* Extra Color */
+  --primary-blue: #00bfff;
+
+  --small-text: 0.875rem;
+  --letter-spacing: 1px;
+
+  /* p text color */
+  --small-text-color: #64748b;
+
+  /* rest of vars */
+  --border-radius: 0.25rem;
+  --letter-spacing: 1px;
+  --transition: 0.3s easy-in-out all;
+  --max-width: 1300px;
+  --fixed-width: 600px;
+  --fluid-width: 90vw;
+  --nav-height: 6rem;
+
+  /* Font Family */
+  --roboto: "Roboto", sans-serif;
+  --poppins: "Poppins", sans-serif;
+  --ubuntu: "Ubuntu", sans-serif;
+
+  /* rest of the colors */
+  --black: #222;
+  --white: #fff;
+  --red-light: #f8d7da;
+  --red-dark: #842029;
+  --green-light: #d1e7dd;
+  --green-dark: #0f5132;
+
+  --small-text: 0.875rem;
+  --extra-small-text: 0.7em;
+  /* rest of the vars */
+
+  --border-radius: 0.25rem;
+  --letter-spacing: 1px;
+  --transition: 0.3s ease-in-out all;
+  --fixed-width: 600px;
+  --fluid-width: 90vw;
+  --nav-height: 6rem;
+  /* box shadow*/
+  --shadow-1: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06);
+  --shadow-2: 0 4px 6px -1px rgba(0, 0, 0, 0.1),
+    0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  --shadow-3: 0 10px 15px -3px rgba(0, 0, 0, 0.1),
+    0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  --shadow-4: 0 20px 25px -5px rgba(0, 0, 0, 0.1),
+    0 10px 10px -5px rgba(0, 0, 0, 0.04);
+  /* DARK MODE */
+
+  --dark-mode-bg-color: #333;
+  --dark-mode-text-color: #f0f0f0;
+  --dark-mode-bg-secondary-color: #3f3f3f;
+  --dark-mode-text-secondary-color: var(--grey-300);
+
+  --background-color: var(--grey-50);
+  --text-color: var(--grey-900);
+  --background-secondary-color: var(--white);
+  --text-secondary-color: var(--grey-500);
+}
+
+.dark-theme {
+  --text-color: var(--dark-mode-text-color);
+  --background-color: var(--dark-mode-bg-color);
+  --text-secondary-color: var(--dark-mode-text-secondary-color);
+  --background-secondary-color: var(--dark-mode-bg-secondary-color);
+}
+
+body {
+  background: #f8fafc;
+  color: #0f172a;
+  font-family: var(--poppins);
+  font-weight: 400;
+  line-height: 1;
+}
+
+a {
+  text-decoration: none;
+  color: #0f172a;
+  padding: 0;
+  margin: 0;
+}
+
+li {
+  list-style: none;
+}
+
+/* All Buttons Section Here */
+
+.full_width_btn {
+  font-family: var(--ubuntu);
+  width: 100%;
+  height: 2.4em;
+  margin: 15px 0;
+  background: var(--primary-40);
+  font-weight: 400;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 17px;
+  letter-spacing: 1px;
+  border: none;
+  cursor: pointer;
+  position: relative;
+  z-index: 1;
+  overflow: hidden;
+  box-shadow: rgba(50, 50, 93, 0.25) 0px 6px 12px -2px,
+    rgba(0, 0, 0, 0.3) 0px 3px 7px -3px;
+  transition: all 0.3s ease-in-out;
+}
+
+.full_width_btn:hover {
+  transform: scale(1.05);
+  color: var(--primary-40);
+}
+
+.full_width_btn:after {
+  content: "";
+  background: #f8fafc;
+  position: absolute;
+  z-index: -1;
+  left: -20%;
+  right: -20%;
+  top: 0;
+  bottom: 0;
+  transform: skewX(-45deg) scale(0, 1);
+  transition: all 0.5s;
+  border: none;
+}
+
+.full_width_btn:hover:after {
+  transform: skewX(-45deg) scale(1, 1);
+  -webkit-transition: all 0.5s;
+  transition: all 0.5s;
+}
+
+.btn {
+  font-family: var(--poppins);
+  width: 5.7em;
+  height: 2.4em;
+  margin: 0.5em;
+  display: flex;
+  text-align: center;
+  align-items: center;
+  justify-content: center;
+  background: var(--primary-37);
+  font-weight: 400;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 17px;
+  letter-spacing: 1px;
+  border: none;
+  cursor: pointer;
+  position: relative;
+  z-index: 1;
+  overflow: hidden;
+  box-shadow: rgba(50, 50, 93, 0.25) 0px 6px 12px -2px,
+    rgba(0, 0, 0, 0.3) 0px 3px 7px -3px;
+  transition: all 0.3s ease-in-out;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+  color: var(--primary-40);
+}
+
+.btn:after {
+  content: "";
+  background: #f8fafc;
+  position: absolute;
+  z-index: -1;
+  left: -20%;
+  right: -20%;
+  top: 0;
+  bottom: 0;
+  transform: skewX(-45deg) scale(0, 1);
+  transition: all 0.5s;
+  border: none;
+}
+
+.btn:hover:after {
+  transform: skewX(-45deg) scale(1, 1);
+  -webkit-transition: all 0.5s;
+  transition: all 0.5s;
+}
+
+@media screen and (max-width: 768px) {
+  .responsive {
+    width: 90%;
+    margin: 30px;
+    padding: 30px;
+  }
+}
+
+@media screen and (max-width: 425px) {
+  .btn {
+    width: 5.5em;
+    height: 2.7em;
+    font-size: 15px;
+  }
+  .responsive {
+    width: 90%;
+    margin: 30px;
+    padding: 30px;
+  }
+}
+@media screen and (max-width: 375px) {
+  .btn {
+    width: 5.5em;
+    height: 2.7em;
+    font-size: 15px;
+  }
+  .responsive {
+    width: 90%;
+    margin: 30px;
+    padding: 30px;
+  }
+}
+
+.cardOne {
+  background: #fcb4b5;
+}
+.cardTwo {
+  background: #4ce89e !important;
+}
+.cardThree {
+  background: #fffe97 !important;
+}
+.cardFore {
+  background: #2fe0e6 !important;
+}
+
+.btn-block {
+  background-color: #000;
+  color: #fff;
+  border-radius: 7px;
+  padding: 7px 12px;
+  font-size: 15px;
+  cursor: pointer;
+  text-transform: capitalize;
+  margin-top: 10px;
+  border: none;
+}
+
+.btn-blue {
+  background-color: var(--primary-blue);
+  border-radius: 5px;
+  border: none;
+  display: inline-block;
+  cursor: pointer;
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: bold;
+  padding: 13px 23px;
+  text-decoration: none;
+  text-transform: capitalize;
+  transition: var(--transition);
+  margin: 10px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  font-family: var(--roboto);
+}
+
+.btn-blue:hover {
+  transform: scale(1.05);
+  box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+}
+
+.pay-section {
+  padding: 5px 10px;
+  border-radius: 25px;
+  color: #fff;
+  font-weight: 500;
+  font-size: 10px;
+}
+
+.not-payed {
+  background-color: var(--primary-37);
+}
+.payed {
+  background-color: green;
+}
+
+nav {
+  width: 100%;
+}
+.nav-container {
+  max-width: 1300px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.logo {
+  width: 180px;
+}
+
+ul {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+li {
+  display: flex;
+  margin-right: 10px;
+  align-items: center;
+  justify-content: center;
+  width: 2.7em;
+  height: 2.7em;
+  background-color: var(--primary-37);
+  border-radius: 25%;
+  box-shadow: rgba(50, 50, 93, 0.25) 0px 6px 12px -2px,
+    rgba(0, 0, 0, 0.3) 0px 3px 7px -3px;
+  transition: all 0.3s ease-in-out;
+}
+li a {
+  color: #fff;
+  font-size: 1.4rem;
+}
+
+li:hover,
+li a:hover {
+  transform: scale(1.05);
+}
+
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+/* Hide the number input spinners in Firefox */
+input[type="number"] {
+  -moz-appearance: textfield;
+}
